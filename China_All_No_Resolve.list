@@ -1,11 +1,11 @@
 # NAME: China
 # DOMAIN: 17
-# DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 3674
+# DOMAIN-KEYWORD: 10
+# DOMAIN-SUFFIX: 3686
 # IP-CIDR: 17
 # IP-CIDR6: 4
 # USER-AGENT: 31
-# TOTAL: 3752
+# TOTAL: 3765
 DOMAIN,analytics.strava.com
 DOMAIN,blzddist1-a.akamaihd.net
 DOMAIN,cdn.angruo.com
@@ -3705,6 +3705,10 @@ DOMAIN-SUFFIX,acg.imscc.cc
 DOMAIN-SUFFIX,api3.uszim.com
 DOMAIN-SUFFIX,tagweb.vip
 DOMAIN-SUFFIX,tagxx.vip
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,yhgfb-cn-static.com
+DOMAIN-SUFFIX,oceanengine.com
+DOMAIN-SUFFIX,cloud.tencent.com
 DOMAIN-KEYWORD,.hibuild
 DOMAIN-KEYWORD,.tmall.com
 DOMAIN-KEYWORD,alicdn
